@@ -1,0 +1,171 @@
+/* =============================
+   BASE RESETS & GLOBAL STYLES
+============================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0f172a; /* slate-900 */
+  color: #f8fafc; /* text-white-like */
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.6;
+}
+
+/* Headings */
+h1, h2, h3, h4 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  line-height: 1.1;
+}
+
+h2, h3, h4 {
+  line-height: 1.2;
+}
+
+/* Section spacing */
+section {
+  padding-top: 6rem;   /* ~py-24 */
+  padding-bottom: 6rem;
+}
+
+/* =============================
+   LINKS & TEXT STYLING
+============================= */
+a {
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+a:hover {
+  color: #f59e0b; /* amber-500 */
+}
+
+/* Paragraph refinement */
+p {
+  color: #e2e8f0; /* gray-300 */
+  font-size: 1.05rem;
+}
+
+/* =============================
+   BUTTONS
+============================= */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.875rem 1.75rem; /* ~py-3.5 px-7 */
+  border-radius: 9999px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Primary Button */
+.btn-primary {
+  background-color: #f59e0b; /* amber-500 */
+  color: #fff;
+  box-shadow: 0 0 20px rgba(245, 158, 11, 0.25);
+}
+
+.btn-primary:hover {
+  background-color: #d97706; /* amber-600 */
+  box-shadow: 0 0 30px rgba(245, 158, 11, 0.4);
+  transform: translateY(-2px);
+}
+
+/* Outline Button */
+.btn-outline {
+  border: 2px solid #f59e0b;
+  color: #f59e0b;
+  background-color: transparent;
+}
+
+.btn-outline:hover {
+  background-color: #f59e0b;
+  color: #0f172a;
+  box-shadow: 0 0 20px rgba(245, 158, 11, 0.3);
+  transform: translateY(-2px);
+}
+
+/* =============================
+   CARD STYLING & HOVER EFFECTS
+============================= */
+.card {
+  background-color: #1e293b; /* slate-800 */
+  border-radius: 1rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: all 0.4s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(245, 158, 11, 0.15);
+}
+
+/* Project Card Image Hover */
+.project-card img {
+  transition: transform 0.6s ease;
+  border-radius: 1rem;
+}
+
+.project-card:hover img {
+  transform: scale(1.06);
+}
+
+/* =============================
+   NAVBAR & SCROLL EFFECTS
+============================= */
+header {
+  transition: all 0.3s ease;
+}
+
+header.scrolled {
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+}
+
+/* =============================
+   UTILITIES & ANIMATIONS
+============================= */
+@keyframes zoom {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.08);
+  }
+}
+
+.animate-zoom {
+  animation: zoom 20s ease-in-out infinite;
+}
+
+/* Subtle Fade */
+.fade-in {
+  animation: fadeIn 1s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
