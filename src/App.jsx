@@ -20,7 +20,7 @@ export default function App() {
   }, [])
 
   return (
-    <div className="font-sans">
+    <div className="font-sans app-container">
       <Navbar />
       <main>
         <Hero />

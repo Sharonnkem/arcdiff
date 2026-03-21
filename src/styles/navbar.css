@@ -1,6 +1,7 @@
 .header {
   position: fixed;
   width: 100%;
+  max-width: 2000px;
   z-index: 50;
   transition: all 300ms ease;
 }
@@ -78,6 +79,8 @@
 .mobile-menu-button {
   display: block;
   transition: color 300ms ease;
+  background-color: transparent;
+  border: none;
 }
 
 .mobile-menu-button.scrolled {
@@ -85,7 +88,7 @@
 }
 
 .mobile-menu-button.not-scrolled {
-  color: white;
+  color: #111827;
 }
 
 .mobile-menu {

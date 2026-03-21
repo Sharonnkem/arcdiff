@@ -31,7 +31,9 @@ export default function Navbar() {
       <div className="header-container">
         <div className="logo">
           {/* SVG logo */}
-          <img src={logoSrc} alt="ArcDiff logo" className={`site-logo ${scrolled ? 'scrolled' : ''}`} />
+          <a href="#home">
+            <img src={logoSrc} alt="ArcDiff logo" className={`site-logo ${scrolled ? 'scrolled' : ''}`} />
+          </a>
         </div>
 
         {/* Desktop Nav */}
