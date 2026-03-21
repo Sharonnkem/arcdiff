@@ -50,7 +50,7 @@ export default function Contact() {
     <section id="contact" className="contact-section">
       <div className="contact-container">
         {/* LEFT INFO */}
-        <div data-aos="fade-right" className="contact-info">
+        <div data-aos="fade-down" className="contact-info">
           <h2 className="contact-title">
             Let's Create Something{" "}
             <span className="contact-title-highlight">Amazing</span>
@@ -106,7 +106,7 @@ export default function Contact() {
         </div>
 
         {/* FORM */}
-        <form onSubmit={handleSubmit} data-aos="fade-left" className="contact-form">
+        <form onSubmit={handleSubmit} data-aos="fade-up" className="contact-form">
           <div className="form-group">
             <label className="form-label">Full Name</label>
 
@@ -114,7 +114,7 @@ export default function Contact() {
               name="name"
               value={form.name}
               onChange={handleChange}
-              placeholder=" Your name"
+              placeholder="  Your name"
               className="form-input"
               required
             />
@@ -127,7 +127,7 @@ export default function Contact() {
               name="email"
               value={form.email}
               onChange={handleChange}
-              placeholder=" Your email"
+              placeholder="  Your email"
               className="form-input"
               required
             />

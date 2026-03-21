@@ -7,7 +7,7 @@ export default function About() {
       <div className="about-container">
         <div className="about-grid">
           {/* LEFT CONTENT */}
-          <div data-aos="fade-left" className="about-text" >
+          <div data-aos="fade-down" className="about-text" >
             <h2>
               About <span className="highlight">Us</span>
             </h2>
@@ -40,7 +40,7 @@ export default function About() {
           </div>
 
           {/* RIGHT IMAGE */}
-          <div data-aos="fade-right" className="about-image">
+          <div data-aos="fade-up" className="about-image">
             
             <div className="experience-box">
               <div className="years">7+</div>

@@ -16,7 +16,7 @@ export default function Services() {
 
         <div className="services-grid">
           {services.map((s) => (
-            <div key={s.title} className="service-card" data-aos="fade-up">
+            <div key={s.title} className="service-card" data-aos="flip-up">
               <h3 className="service-title">{s.title}</h3>
               <p className="service-description">{s.desc}</p>
             </div>

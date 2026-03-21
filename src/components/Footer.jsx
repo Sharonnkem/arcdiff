@@ -45,7 +45,7 @@ export default function Footer() {
             <h4>Newsletter</h4>
             <p>Subscribe to our newsletter for latest updates.</p>
             <div className="footer-newsletter-form">
-              <input type="email" placeholder="Your email" />
+              <input type="email" placeholder=" Your email" />
               <button>Send</button>
             </div>
           </div>
